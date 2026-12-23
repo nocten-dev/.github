@@ -1,12 +1,25 @@
-# nocten
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/nocten-bone.svg">
+  <img alt="nocten" src="./assets/nocten-iron.svg" width="320">
+</picture>
 
-we build the tools we wished existed. open source, based in austin, tx.
+**we build the tools we wished existed.**
 
-- [burner](https://github.com/patrickhere/burner) -> throwaway linux vms, one command. [burnervm.dev](https://burnervm.dev)
-- keybolt -> next up
+open source software & tools, starting with burner. based in austin, tx.
 
-we also do small business it: hosting, management and systems for local businesses in texas and oklahoma.
+### what we're building
 
-[nocten.dev](https://nocten.dev) · hello@nocten.dev
+| project | what it is | status |
+|---|---|---|
+| [burner](https://github.com/patrickhere/burner) | throwaway linux vms, one command -> [burnervm.dev](https://burnervm.dev) | live |
+| keybolt | open source ssh key host | next up |
 
-*nox favet fabris*
+### what pays the bills
+
+small business it for local shops in texas and oklahoma: hosting, management and systems. more at [nocten.dev](https://nocten.dev).
+
+### say hi
+
+[nocten.dev](https://nocten.dev) · [hello@nocten.dev](mailto:hello@nocten.dev)
+
+<sub><i>nox favet fabris</i></sub>
