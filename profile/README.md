@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/nocten-bone.svg">
-  <img alt="nocten" src="./assets/nocten-iron.svg" width="320">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nocten-dev/.github/main/profile/assets/nocten-bone.svg">
+  <img alt="nocten" src="https://raw.githubusercontent.com/nocten-dev/.github/main/profile/assets/nocten-iron.svg" width="320">
 </picture>
 
 **we build the tools we wished existed.**
